@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\carl.hoel\\source\\repos\\Examens-arbete-skapande-av-data\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F87285E0-7D4B-45FD-83DD-C32F458486A6}|Examens-arbete-skapande-av-data\\Examens-arbete-skapande-av-data.pyproj|C:\\Users\\carl.hoel\\source\\repos\\Examens-arbete-skapande-av-data\\Examens-arbete-skapande-av-data\\Examens_arbete_skapande_av_data.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F87285E0-7D4B-45FD-83DD-C32F458486A6}|Examens-arbete-skapande-av-data\\Examens-arbete-skapande-av-data.pyproj|solutionrelative:Examens-arbete-skapande-av-data\\Examens_arbete_skapande_av_data.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Examens_arbete_skapande_av_data.py",
+              "DocumentMoniker": "C:\\Users\\carl.hoel\\source\\repos\\Examens-arbete-skapande-av-data\\Examens-arbete-skapande-av-data\\Examens_arbete_skapande_av_data.py",
+              "RelativeDocumentMoniker": "Examens-arbete-skapande-av-data\\Examens_arbete_skapande_av_data.py",
+              "ToolTip": "C:\\Users\\carl.hoel\\source\\repos\\Examens-arbete-skapande-av-data\\Examens-arbete-skapande-av-data\\Examens_arbete_skapande_av_data.py",
+              "RelativeToolTip": "Examens-arbete-skapande-av-data\\Examens_arbete_skapande_av_data.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-02-05T12:48:34.091Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
